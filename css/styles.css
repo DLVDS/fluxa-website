@@ -573,3 +573,8 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
   .nav__links, .nav__cta { display: none; }
   .nav__hamburger { display: flex; }
 }
+
+/* ── Homepage pricing: link to organisation licences ──────────────────────── */
+.pricing__team { text-align: center; margin-top: 36px; color: var(--ink-soft); font-size: 1rem; }
+.pricing__team a { color: var(--teal); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.pricing__team a:hover { color: var(--teal-deep); }
