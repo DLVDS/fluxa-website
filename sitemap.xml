@@ -13,6 +13,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://fluxa.com.au/business.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://fluxa.com.au/support.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>monthly</changefreq>
