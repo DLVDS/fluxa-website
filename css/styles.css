@@ -581,3 +581,35 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 
 /* ── Form success: centre the tick (svg is display:block site-wide) ───────── */
 .form-success__icon svg { margin: 0 auto; }
+
+/* ── Meet Sofia (home page) ────────────────────────────────────────────── */
+.sofia__intro { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); gap: 72px; align-items: center; }
+.sofia__portrait { justify-self: center; width: 100%; max-width: 420px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 34px 60px -38px rgba(28,24,19,0.5); }
+.sofia__portrait img, .scene-card img { width: 100%; height: auto; }
+.sofia__copy h2 { margin-bottom: 20px; }
+.sofia__lead { color: var(--ink-soft); font-size: 1.12rem; max-width: 46ch; }
+.sofia__points { list-style: none; margin-top: 26px; display: grid; gap: 14px; }
+.sofia__points li { position: relative; padding-left: 30px; max-width: 46ch; }
+.sofia__points li::before { content: ""; position: absolute; left: 2px; top: 0.55em; width: 14px; height: 2px; background: var(--amber); border-radius: 2px; }
+.sofia__scenes-title { text-align: center; margin: 88px 0 32px; }
+.sofia__scenes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.scene-card { background: var(--paper-raised); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.scene-card figcaption { display: grid; gap: 6px; padding: 18px 20px 22px; }
+.scene-card__where { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber-deep); }
+.scene-card__phrase { font-family: var(--font-display); font-weight: 500; font-size: 1.22rem; line-height: 1.2; color: var(--teal-deep); }
+.scene-card__meaning { color: var(--ink-soft); font-size: 0.93rem; }
+.sofia__note { text-align: center; margin: 28px auto 0; max-width: 62ch; color: var(--ink-faint); font-size: 0.88rem; }
+@media (max-width: 920px) {
+  .sofia__intro { grid-template-columns: 1fr; gap: 40px; }
+  .sofia__copy { text-align: center; }
+  .sofia__lead, .sofia__points li { max-width: none; }
+  .sofia__points { justify-items: center; }
+  .sofia__points li { padding-left: 0; }
+  .sofia__points li::before { display: none; }
+  .sofia__portrait { max-width: 360px; }
+  .sofia__scenes { grid-template-columns: 1fr 1fr; }
+  .sofia__scenes-title { margin-top: 64px; }
+}
+@media (max-width: 520px) {
+  .sofia__scenes { grid-template-columns: 1fr; }
+}
