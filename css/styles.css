@@ -613,3 +613,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 @media (max-width: 520px) {
   .sofia__scenes { grid-template-columns: 1fr; }
 }
+
+/* ── Pricing: which currency the prices are in ─────────────────────────── */
+.pricing__currency { text-align: center; margin: 32px auto 0; max-width: 60ch; color: var(--ink-faint); font-size: 0.9rem; }
+.pricing__currency + .pricing__team { margin-top: 14px; }
