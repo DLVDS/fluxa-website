@@ -566,7 +566,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 .value-card__icon, .form-success__icon { color: var(--teal); }
 .built-item__icon:empty { display: none; }
 
-/* ── Nav: 5 links (adds For Organisations) — keep on one line, switch to the
+/* ── Nav: 5 links (adds For Business) — keep on one line, switch to the
    hamburger menu a little earlier so links never wrap ─────────────────────── */
 .nav__link, .nav__cta { white-space: nowrap; }
 @media (max-width: 880px) {
